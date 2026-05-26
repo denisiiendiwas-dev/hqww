@@ -1,6 +1,7 @@
 """
 Generator makalah .docx:
-"Penggunaan Metode SfM untuk Aplikasi Fotogrametri Bawah Air"
+"Penerapan Teknik Fotogrametri Bawah Air Berbasis SfM
+ untuk Pemetaan Objek Permukaan Bawah Air"
 """
 
 from docx import Document
@@ -90,8 +91,8 @@ for _ in range(3):
     doc.add_paragraph()
 
 add_heading_center("MAKALAH", size=16)
-add_heading_center("PENGGUNAAN METODE STRUCTURE-FROM-MOTION (SfM)", size=16)
-add_heading_center("UNTUK APLIKASI FOTOGRAMETRI BAWAH AIR", size=16, space_after=24)
+add_heading_center("PENERAPAN TEKNIK FOTOGRAMETRI BAWAH AIR BERBASIS SfM", size=16)
+add_heading_center("UNTUK PEMETAAN OBJEK PERMUKAAN BAWAH AIR", size=16, space_after=24)
 
 for _ in range(2):
     doc.add_paragraph()
@@ -118,12 +119,13 @@ doc.add_paragraph()
 
 add_paragraph_justify(
     "Puji syukur penulis panjatkan kepada Tuhan Yang Maha Esa atas rahmat dan "
-    "karunia-Nya sehingga makalah berjudul \"Penggunaan Metode Structure-from-Motion "
-    "(SfM) untuk Aplikasi Fotogrametri Bawah Air\" ini dapat diselesaikan tepat "
-    "waktu. Makalah ini disusun sebagai kajian literatur terhadap perkembangan "
-    "metode fotogrametri, khususnya pada lingkungan bawah air, yang saat ini "
-    "menjadi salah satu topik penting dalam bidang geomatika, arkeologi maritim, "
-    "ekologi laut, dan inspeksi struktur bawah air."
+    "karunia-Nya sehingga makalah berjudul \"Penerapan Teknik Fotogrametri Bawah "
+    "Air Berbasis SfM untuk Pemetaan Objek Permukaan Bawah Air\" ini dapat "
+    "diselesaikan tepat waktu. Makalah ini disusun sebagai kajian literatur "
+    "terhadap perkembangan teknik fotogrametri, khususnya pada lingkungan bawah "
+    "air dengan pendekatan Structure-from-Motion (SfM), yang saat ini menjadi "
+    "salah satu topik penting dalam bidang geomatika, hidrografi, arkeologi "
+    "maritim, ekologi laut, dan inspeksi struktur bawah air."
 )
 add_paragraph_justify(
     "Penulis menyadari bahwa makalah ini masih jauh dari sempurna. Oleh karena itu, "
@@ -218,17 +220,13 @@ add_paragraph_justify(
 
 add_heading_left("1.2 Rumusan Masalah")
 add_paragraph_justify(
-    "Berdasarkan latar belakang di atas, dirumuskan beberapa permasalahan sebagai "
-    "berikut:", indent=False
+    "Berdasarkan latar belakang di atas, dirumuskan tiga permasalahan pokok "
+    "sebagai berikut:", indent=False
 )
 rumusan = [
-    "Apa yang dimaksud dengan fotogrametri bawah air dan bagaimana karakteristiknya?",
-    "Apa pengertian Structure-from-Motion (SfM) dan bagaimana fungsinya dalam aplikasi fotogrametri bawah air?",
-    "Spesifikasi dan tipe peralatan, kamera, serta hardware apa saja yang dapat digunakan untuk akuisisi data SfM bawah air?",
-    "Algoritma apa saja yang cocok dan umum digunakan dalam pipeline SfM bawah air?",
-    "Aplikasi/perangkat lunak apa yang umum digunakan dan bagaimana tahapan pengolahannya?",
-    "Bagaimana hasil pengolahan dan perbandingan antar pendekatan/perangkat lunak?",
-    "Apa kelebihan dan kekurangan dari setiap kombinasi algoritma, perangkat lunak, dan perangkat keras?",
+    "Apa yang dimaksud dengan fotogrametri bawah air dan metode Structure-from-Motion (SfM) serta bagaimana fungsinya dalam pemetaan objek permukaan bawah air?",
+    "Bagaimana spesifikasi peralatan/hardware, algoritma, dan perangkat lunak yang dapat digunakan dalam penerapan teknik fotogrametri bawah air berbasis SfM?",
+    "Bagaimana hasil pemetaan yang dihasilkan serta kelebihan dan kekurangan dari setiap kombinasi hardware, algoritma, dan perangkat lunak yang digunakan?",
 ]
 for i, r in enumerate(rumusan, 1):
     p = doc.add_paragraph()
@@ -241,16 +239,13 @@ for i, r in enumerate(rumusan, 1):
 
 add_heading_left("1.3 Tujuan Pembahasan")
 add_paragraph_justify(
-    "Tujuan dari penulisan makalah ini adalah:", indent=False
+    "Sejalan dengan rumusan masalah di atas, tujuan dari penulisan makalah ini "
+    "adalah:", indent=False
 )
 tujuan = [
-    "Menjelaskan konsep dasar fotogrametri bawah air beserta tantangan yang dihadapi.",
-    "Menguraikan pengertian metode Structure-from-Motion (SfM) dan fungsinya pada lingkungan bawah air.",
-    "Memaparkan spesifikasi serta tipe peralatan dan kamera yang dapat digunakan.",
-    "Mengidentifikasi algoritma-algoritma yang sesuai untuk metode SfM bawah air.",
-    "Menjelaskan perangkat lunak yang umum digunakan beserta alur pengolahannya.",
-    "Membandingkan hasil pengolahan dari beberapa pendekatan dalam bentuk tabel.",
-    "Menganalisis kelebihan dan kekurangan dari setiap pendekatan tersebut.",
+    "Menjelaskan pengertian fotogrametri bawah air dan metode Structure-from-Motion (SfM) beserta fungsinya dalam pemetaan objek permukaan bawah air.",
+    "Menguraikan spesifikasi peralatan/hardware, algoritma, dan perangkat lunak yang digunakan dalam penerapan teknik fotogrametri bawah air berbasis SfM.",
+    "Menganalisis hasil pemetaan beserta kelebihan dan kekurangan dari setiap kombinasi hardware, algoritma, dan perangkat lunak yang digunakan.",
 ]
 for i, t in enumerate(tujuan, 1):
     p = doc.add_paragraph()
@@ -806,17 +801,13 @@ add_heading_center("PENUTUP", size=14, space_after=18)
 
 add_heading_left("3.1 Kesimpulan")
 add_paragraph_justify(
-    "Berdasarkan pembahasan pada bab sebelumnya, dapat ditarik beberapa kesimpulan "
-    "sebagai berikut:"
+    "Berdasarkan pembahasan pada bab sebelumnya, dapat ditarik kesimpulan yang "
+    "menjawab tiga tujuan pembahasan dari makalah ini, yaitu:"
 )
 kesimpulan = [
-    "Fotogrametri bawah air adalah teknik perolehan informasi geometri objek dari citra fotografis pada lingkungan akuatik, yang dihadapkan pada tantangan refraksi, hamburan cahaya, dan keterbatasan visibilitas.",
-    "Structure-from-Motion (SfM) merupakan metode fotogrametri-computer vision yang merekonstruksi struktur 3D dan posisi kamera secara simultan dari serangkaian citra 2D, menjadikannya solusi yang fleksibel dan ekonomis untuk pemetaan bawah air.",
-    "Hardware yang dapat digunakan beragam, mulai dari DSLR/mirrorless dengan housing, kamera aksi (GoPro), kamera 360°, UAV RTK untuk through-water photogrammetry, hingga ROV/AUV. Pilihan disesuaikan dengan kedalaman, area, anggaran, dan tujuan studi.",
-    "Algoritma kunci pada pipeline SfM bawah air meliputi feature detection (SIFT, AKAZE, SuperPoint), feature matching, RANSAC, bundle adjustment (termasuk varian refractive), serta MVS (SGM, MVSNet) untuk dense reconstruction.",
-    "Perangkat lunak yang umum digunakan adalah Agisoft Metashape, RealityCapture, Pix4D, COLMAP, dan MicMac. Tahapan pengolahannya secara umum meliputi akuisisi, pra-pemrosesan citra, alignment, dense matching, mesh & texture, hingga pembuatan ortomosaik/DEM dan validasi akurasi.",
-    "Hasil studi menunjukkan akurasi SfM bawah air berkisar dari sub-sentimeter (DSLR + Metashape) hingga 10–20 cm (UAV RTK pada perairan dangkal), dengan tren terbaru pada deep learning (NeRF, 3D Gaussian Splatting) yang menjanjikan kualitas visual lebih baik.",
-    "Setiap kombinasi hardware-software-algoritma memiliki trade-off antara biaya, kemudahan penggunaan, akurasi, dan robustness. Tidak ada solusi tunggal yang ideal untuk semua kasus bawah air.",
+    "Fotogrametri bawah air merupakan teknik perolehan informasi geometri (bentuk, ukuran, dan posisi) suatu objek dari citra fotografis yang diakuisisi pada lingkungan akuatik. Metode Structure-from-Motion (SfM) adalah pendekatan fotogrametri-computer vision yang merekonstruksi struktur 3D objek sekaligus menghitung posisi dan orientasi kamera secara simultan dari serangkaian citra 2D yang saling tumpang-tindih. Dalam pemetaan objek permukaan bawah air, SfM berfungsi untuk menghasilkan model 3D, ortomosaik, serta Digital Elevation Model (DEM) bagi situs arkeologi, terumbu karang, dan struktur bawah air dengan biaya rendah dan bersifat non-destruktif.",
+    "Penerapan teknik fotogrametri bawah air berbasis SfM didukung oleh beragam kombinasi peralatan, algoritma, dan perangkat lunak. Hardware yang umum digunakan meliputi kamera DSLR/mirrorless dengan underwater housing dan dome port, kamera aksi seperti GoPro, kamera 360°, UAV ber-RTK untuk through-water photogrammetry pada perairan dangkal, hingga ROV/AUV untuk kedalaman besar. Algoritma kunci pada pipeline SfM mencakup feature detection (SIFT, AKAZE, SuperPoint), feature matching, RANSAC untuk geometric verification, bundle adjustment (termasuk varian refractive bundle adjustment), serta Multi-View Stereo seperti SGM dan MVSNet untuk dense reconstruction. Perangkat lunak yang umum digunakan adalah Agisoft Metashape, RealityCapture, Pix4D, COLMAP, dan MicMac dengan tahapan pengolahan baku: akuisisi citra, pra-pemrosesan, image alignment, pembentukan dense cloud, mesh, tekstur, hingga ortomosaik dan DEM.",
+    "Hasil pemetaan SfM bawah air menunjukkan akurasi yang bervariasi, mulai dari sub-sentimeter pada kombinasi DSLR + dome port + Agisoft Metashape, sekitar 5–10 cm pada kamera aksi seperti GoPro, hingga 10–20 cm pada UAV RTK untuk perairan dangkal. Setiap kombinasi memiliki kelebihan dan kekurangan: DSLR memberikan akurasi terbaik namun mahal dan sulit dioperasikan; kamera aksi murah dan praktis namun memiliki distorsi fisheye dan noise tinggi; UAV RTK efisien untuk area luas namun terbatas pada perairan dangkal yang jernih. Software komersial seperti Metashape unggul dalam kemudahan penggunaan, sedangkan COLMAP unggul dalam fleksibilitas riset. Tidak ada solusi tunggal yang ideal untuk semua kasus; pemilihan kombinasi harus mempertimbangkan kondisi perairan, jenis objek, anggaran, serta tingkat akurasi yang dibutuhkan.",
 ]
 for i, k in enumerate(kesimpulan, 1):
     p = doc.add_paragraph()
